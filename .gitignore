@@ -1,0 +1,16 @@
+# Pycache
+__pycache__/*
+*.pyc 
+
+# Other Python Misc Stuff
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+*.log
+.DS_Store

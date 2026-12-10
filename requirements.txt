@@ -1,0 +1,5 @@
+# Zobra has no third-party runtime dependencies.
+#
+# The only GUI backend used is Tkinter, which ships with CPython.
+# Communication with the Zanop Kernel uses only the Python standard
+# library (socket, pathlib).

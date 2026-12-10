@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zobra"
+version = "1.0.0"
+description = "Python Library of Zanop OS — build TUI and GUI apps for the Zanop Kernel"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "GPL-3.0-or-later"
+authors = [
+    { name = "Zobra Contributors" },
+]
+keywords = ["zanop", "os", "tui", "gui", "kernel"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/private09773/Zobra"
+Documentation = "https://wiki.zanop-technologies.cc.cd"
+Repository = "https://github.com/private09773/Zobra"
+Issues = "https://github.com/private09773/Zobra/issues"
+
+[tool.setuptools.packages.find]
+include = ["Zobra*"]
